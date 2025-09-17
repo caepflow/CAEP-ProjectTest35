@@ -1,0 +1,7 @@
+id: a3ee5a1c-3330-496a-a8b1-abc936959b33
+name: Gateway
+type: gateway
+description: Gateway
+port: 10000
+services:
+- service: 57d2b238-ee7f-5408-acd4-33bbb80e60bc

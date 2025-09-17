@@ -1,0 +1,9 @@
+id: bdffa5d2-d716-4c65-8288-a23f6e85ff31
+name: Domain
+type: domain
+description: Domain example
+namespace: Ca.CaepFlow.Domain
+interactions:
+- type: scenario
+  targetId: f6c8fefa-2703-4f75-b1ef-73e8dcda5896
+  level: component
